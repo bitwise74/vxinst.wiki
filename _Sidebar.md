@@ -1,7 +1,7 @@
 ## For normal users
 - [How to use](https://github.com/Reishimanfr/vxinstagram/wiki/How-to-use-VxInstagram)
 ## Public API
-- [Available Endpoints]()
+- [Available Endpoints](https://github.com/Reishimanfr/vxinstagram/wiki/Public-endpoints)
 ## Self hosting
 - [Linux]()
 - [Mac]()
