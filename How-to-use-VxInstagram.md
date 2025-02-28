@@ -1,3 +1,4 @@
+## ⚠️ This wiki is still not fully finished. Some information may be missing. Feel free to ask me directly about anything
 This page is available in a nicer format [here](https://www.vxinstagram.com)
 
 Using VxInstagram is very simple. All you have to do is include `vx` before any instagram URL like so:
