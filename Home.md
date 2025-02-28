@@ -1,0 +1,1 @@
+Welcome to the VxInstagram wiki! Please check the sidebar to the right for help and information regarding different topics.
